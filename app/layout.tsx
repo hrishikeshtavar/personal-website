@@ -29,9 +29,9 @@ const mono = JetBrains_Mono({
 
 // Page title/description used for the browser tab and link previews (OG/Twitter cards).
 export const metadata: Metadata = {
-  title: "Hrishikesh Tavar — Product Owner · AI/ML Engineer · Data Analyst · Mentor",
+  title: "Hrishikesh Tavar | AI Product Owner",
   description:
-    "Cross-border technology builder shipping AI, IoT and web systems for governments, startups and enterprise clients across the UK, India and the Middle East.",
+    "AI Product Owner (CSPO, CSM) in Coventry, UK. 5+ years owning roadmaps, backlogs and launches for data and AI products, from Warwick Business School's alumni platform to Invixa AI, winner of the Google Cloud × NatWest Hackathon.",
 };
 
 export default function RootLayout({

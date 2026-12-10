@@ -34,9 +34,9 @@ export const FEATURED_PROJECTS: Project[] = [
   {
     slug: "invixa-ai",
     title: "Invixa AI",
-    badge: "Founder · Technical Lead",
+    badge: "Co-founder · Product Lead",
     description:
-      "Company site for the Google Cloud–backed invoice fraud detection platform I co-founded and lead as Technical Lead — winner of the Google Cloud × NatWest Hackathon Grand Final and part of the NatWest Accelerator.",
+      "Company site for the Google Cloud–backed invoice fraud detection platform I co-founded as Product Lead. Winner of the Google Cloud × NatWest Hackathon Grand Final and part of the NatWest Accelerator.",
     stack: ["Next.js", "TypeScript", "GCP"],
     category: "Product",
     githubUrl: "https://github.com/hrishikeshtavar/invixa.ai-website",

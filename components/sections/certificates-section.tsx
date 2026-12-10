@@ -40,7 +40,8 @@ export function CertificatesSection() {
               </span>
             </div>
             <p className="text-xs text-[var(--ink-muted)]">
-              {cert.issuer} · {cert.date}
+              {cert.issuer}
+              {cert.date ? ` · ${cert.date}` : ""}
             </p>
           </div>
         ))}

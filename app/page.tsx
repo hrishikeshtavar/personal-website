@@ -1,7 +1,6 @@
 import { HeroSection } from "@/components/sections/hero-section";
 import { StatsSection } from "@/components/sections/stats-section";
 import { FieldProofSection } from "@/components/sections/field-proof-section";
-import { StatusBanner } from "@/components/sections/status-banner";
 import { ProjectsSection } from "@/components/sections/projects-section";
 import { SkillsSection } from "@/components/sections/skills-section";
 import { CertificatesSection } from "@/components/sections/certificates-section";
@@ -14,8 +13,8 @@ import { SiteFooter } from "@/components/sections/site-footer";
  * sections in order. Each section owns its own markup, styling, and (where
  * needed) client-side state; see components/sections/.
  *
- * Section order matches the nav order in site-nav.tsx (Projects, Skills,
- * Certifications, Experience, Contact) — keep the two in sync.
+ * Section order matches the nav order in site-nav.tsx (Experience, Projects,
+ * Skills, Certifications, Contact) — keep the two in sync.
  *
  * No background color here deliberately: `bg-[var(--void)]` used to live on
  * <main>, but that's an opaque layer that would sit on top of the single
@@ -32,11 +31,10 @@ export default function Home() {
       <div className="relative z-10 flex flex-col">
         <StatsSection />
         <FieldProofSection />
-        <StatusBanner />
+        <ExperienceSection />
         <ProjectsSection />
         <SkillsSection />
         <CertificatesSection />
-        <ExperienceSection />
         <ContactSection />
         <SiteFooter />
       </div>

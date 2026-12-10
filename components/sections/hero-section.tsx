@@ -18,8 +18,8 @@ import { HERO_PHOTOS } from "@/lib/photos";
 
 /**
  * Full-height hero: a bento grid of six liquid-glass tiles (name, photo,
- * bio, interest, quote, location) over a flat background with the
- * cursor-reactive tube effect as the sole ambient motion — no video, no
+ * bio, interest, quote, location) over the Silk WebGL backdrop
+ * (components/ui/silk-shader.tsx) plus a themed scrim — no video, no
  * gradient overlay.
  *
  * The grid (lg and up) is an explicit 12-column layout with each tile given
@@ -34,10 +34,7 @@ import { HERO_PHOTOS } from "@/lib/photos";
  *
  * Below lg, all of that is ignored — items just stack in DOM order in a
  * single (or 2-up) column, since the span/col-start classes are lg:-only.
- *
- * Two tiles are placeholders pending real content from Hrishi:
- *  - Photo tile: no headshot has been provided yet.
- *  - Quote tile: no personal quote/motto has been provided yet.
+
  *
  * `id="home"` is the anchor target for the persistent SiteNav's logo link.
  */
@@ -71,7 +68,7 @@ export function HeroSection() {
                     className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--teal)]"
                     aria-hidden="true"
                   />
-                  Cross-border technology practice
+                  AI Product Owner
                 </p>
                 <h1 className="font-display text-balance text-4xl font-semibold leading-[1.02] tracking-tight text-[var(--ink)] sm:text-5xl">
                   <WordsPullUp text="Hrishikesh Tavar" delayOffset={0.1} />
@@ -113,10 +110,10 @@ export function HeroSection() {
                   </span>
                 </span>
                 <p className="text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base">
-                  I build AI, IoT and web systems for governments, startups
-                  and enterprise clients across the UK, India and the Middle
-                  East — work that has to hold up in the field, not just in
-                  a demo.
+                  I turn AI and data into products people actually use.
+                  CSPO-certified, with 5+ years owning roadmaps, backlogs
+                  and launches, from Warwick Business School&rsquo;s alumni
+                  platform to an award-winning AI fraud detection startup.
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {PILLARS.map((p) => (
@@ -160,21 +157,20 @@ export function HeroSection() {
               </LiquidGlass>
             </motion.div>
 
-            {/* Quote tile — bottom-right, upper half; placeholder, no
-                personal quote on file yet */}
+            {/* Quote tile — bottom-right, upper half */}
             <motion.div
               {...fadeUpOnMount(0.3)}
               className="lg:col-span-4 lg:col-start-9 lg:row-span-3 lg:row-start-5"
             >
               <LiquidGlass
-                className="h-full min-h-[160px] border-dashed"
+                className="h-full min-h-[160px]"
                 contentClassName="flex h-full flex-col justify-center gap-2 p-6"
               >
                 <QuoteIcon className="h-4 w-4 text-[var(--gold)]" />
-                <p className="text-balance text-sm italic text-[var(--ink-muted)]">
-                  Your quote goes here — send me the words and I&rsquo;ll
-                  swap this in.
-                </p>
+                <blockquote className="text-balance text-sm italic leading-relaxed text-[var(--ink)]">
+                  &ldquo;Build what users need, prove it with data, then
+                  scale it.&rdquo;
+                </blockquote>
               </LiquidGlass>
             </motion.div>
 
@@ -192,7 +188,7 @@ export function HeroSection() {
                   Location
                 </span>
                 <span className="text-sm text-[var(--ink)] sm:text-base">
-                  UK · India · Middle East
+                  Coventry, UK
                 </span>
               </LiquidGlass>
             </motion.div>

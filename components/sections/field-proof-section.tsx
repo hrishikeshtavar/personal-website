@@ -18,7 +18,7 @@ export function FieldProofSection() {
         />
       </div>
       <p className="font-mono-label mt-3 text-center text-xs tracking-[0.1em] text-[var(--ink-muted)]">
-        Google HQ · Indian Army · Maharashtra Forest Dept. · client sites — UK &amp; India
+        Google HQ · Indian Army · Maharashtra Forest Dept. · client sites, UK &amp; India
       </p>
     </section>
   );

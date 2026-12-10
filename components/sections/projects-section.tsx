@@ -135,8 +135,8 @@ export function ProjectsSection() {
           Projects.
         </h2>
         <p className="mt-3 max-w-xl text-sm text-[var(--ink-muted)] sm:text-base">
-          A mix of shipped products and applied AI/ML, data and statistics
-          work — code on GitHub, live links where the project is deployed.
+          Products I have owned and shipped, plus the AI and data work
+          behind them. Code on GitHub, live links where deployed.
         </p>
       </motion.div>
 

@@ -9,12 +9,12 @@ import { Mail, Link2, Code2 } from "lucide-react";
  * section component stays focused on layout rather than content.
  */
 
-/** Role pillars shown under the hero headline, e.g. "Product Owner · AI/ML Engineer". */
+/** Positioning tags shown in the hero bio tile. */
 export const PILLARS = [
-  "Product Owner",
-  "AI/ML Engineer",
-  "Data Analyst",
-  "Mentor",
+  "AI Product Owner",
+  "CSPO · CSM",
+  "Data & Analytics",
+  "Founder",
 ];
 
 export type Stat = {
@@ -24,10 +24,10 @@ export type Stat = {
 
 /** Headline numbers shown in the stats strip below the hero. */
 export const STATS: Stat[] = [
-  { value: "25+", label: "Engineers led" },
-  { value: "80%", label: "Client retention" },
-  { value: "30%", label: "YoY revenue growth" },
-  { value: "1st", label: "Google Cloud × NatWest Hackathon" },
+  { value: "65,000+", label: "Alumni on a platform I owned at WBS" },
+  { value: "20+", label: "Products delivered for enterprise and government" },
+  { value: "25+", label: "Engineers led in Agile delivery" },
+  { value: "1st", label: "of 100+ teams, Google Cloud × NatWest Hackathon" },
 ];
 
 export type ContactLink = {

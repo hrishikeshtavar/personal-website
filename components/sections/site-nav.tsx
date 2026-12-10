@@ -11,10 +11,10 @@ import { ThemeToggle } from "@/components/ui/theme-toggle";
  * founder who isn't soliciting freelance work.
  */
 const NAV_LINKS = [
+  { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Certifications", href: "#certifications" },
-  { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
 
